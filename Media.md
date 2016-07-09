@@ -9,3 +9,6 @@
 * [Vanitha](http://www.vanitha.in/just-in/latest-news/chill-machine-on-trolls.html)
 * [Asianet News](http://www.asianetnews.tv/technology/chalimachine-for-trollers)
 * [Marunadan Malayali](http://www.marunadanmalayali.com/scitech/cyber-space/chali-machine-for-making-troll-48882)
+* [Suprabhaatham](http://suprabhaatham.com/chali-mechine-for-trall/)[Too much of wrong information]
+* [Ente City](http://entecity.com/news/meet-chalimachine-com/)
+* [Deshabhimani](http://www.deshabhimani.com/special/news-special-09-07-2016/573723)

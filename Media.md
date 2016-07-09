@@ -12,3 +12,4 @@
 * [Suprabhaatham](http://suprabhaatham.com/chali-mechine-for-trall/)[Too much of wrong information]
 * [Ente City](http://entecity.com/news/meet-chalimachine-com/)
 * [Deshabhimani](http://www.deshabhimani.com/special/news-special-09-07-2016/573723)
+* [Malabar Flash News](http://www.malabarflash.com/2016/07/Chali.html)

@@ -8,3 +8,4 @@
 * [Sathyam Online](http://www.sathyamonline.com/news-keralam/latest-news/51192)
 * [Vanitha](http://www.vanitha.in/just-in/latest-news/chill-machine-on-trolls.html)
 * [Asianet News](http://www.asianetnews.tv/technology/chalimachine-for-trollers)
+* [Marunadan Malayali](http://www.marunadanmalayali.com/scitech/cyber-space/chali-machine-for-making-troll-48882)

@@ -4,4 +4,6 @@
 * [Twenty Four News](http://twentyfournews.com/chali-machine/)
 * [Dool News](http://www.doolnews.com/chalimachine-new-website-for-memes-and-cartoons258.html)
 * Red FM Thrissur
-* [http://www.sathyamonline.com/news-keralam/latest-news/51192](Sathyam Online)
+* [Sathyam Online](http://www.sathyamonline.com/news-keralam/latest-news/51192)
+* [Vanitha](http://www.vanitha.in/just-in/latest-news/chill-machine-on-trolls.html)
+* [Asianet News](http://www.asianetnews.tv/technology/chalimachine-for-trollers)

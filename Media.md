@@ -13,3 +13,6 @@
 * [Ente City](http://entecity.com/news/meet-chalimachine-com/)
 * [Deshabhimani](http://www.deshabhimani.com/special/news-special-09-07-2016/573723)
 * [Malabar Flash News](http://www.malabarflash.com/2016/07/Chali.html)
+* [Manorama News] (https://www.youtube.com/watch?v=eZPTKCxh5xQ)
+* [Sanghamam] (http://www.sanghamam.com/kouthukavartha.php?id=13669)
+* [K Vartha] (http://www.kvartha.com/2016/07/make-your-own-meme-thanks-to.html)

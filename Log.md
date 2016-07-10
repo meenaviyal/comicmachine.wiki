@@ -1,5 +1,10 @@
 # Change Log
 
+### 0.0.1.3
+* Delete canvas objects with keyboard
+* New favicon
+* Fixed some Javascript errors and UI bugs
+
 ### 0.0.1.2
 * Added Troll Malayalam and Cinema Paradiso Club to Logo Collection
 

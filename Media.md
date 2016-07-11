@@ -16,3 +16,4 @@
 * [Manorama News] (https://www.youtube.com/watch?v=eZPTKCxh5xQ)
 * [Sanghamam] (http://www.sanghamam.com/kouthukavartha.php?id=13669)
 * [K Vartha] (http://www.kvartha.com/2016/07/make-your-own-meme-thanks-to.html)
+* [Kairali News Online] (http://www.kairalinewsonline.com/2016/07/10/60885.html)

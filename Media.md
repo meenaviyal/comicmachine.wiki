@@ -17,3 +17,4 @@
 * [Sanghamam] (http://www.sanghamam.com/kouthukavartha.php?id=13669)
 * [K Vartha] (http://www.kvartha.com/2016/07/make-your-own-meme-thanks-to.html)
 * [Kairali News Online] (http://www.kairalinewsonline.com/2016/07/10/60885.html)
+* [Deccan Chronicle] (epaper.deccanchronicle.com/articledetailpage.aspx?id=5831064) [Alt](https://www.facebook.com/malayaleegraphy/photos/a.156013014562197.1073741836.155704191259746/602581343238693/?type=3&theater)
